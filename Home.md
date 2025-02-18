@@ -1,7 +1,7 @@
 Web-based FlySight ([flysight.ca](https://flysight.ca/)) track viewer and device configuration editor (WIP).
 
-**Requirements:**
-* Net8
+**Dependencies:**
+* Net8 or later
 
 **Environment vars:**
 * GoogleMapsApiKey: Google Maps API key
